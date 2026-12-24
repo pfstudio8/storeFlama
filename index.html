@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Store Flama — Indumentaria | Clorinda, Formosa</title>
+    <meta
+      name="description"
+      content="Conocé la colección de Store Flama, armá tu look y consultá por WhatsApp. Envíos a toda Argentina y retiro en Clorinda, Formosa."
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/Oswald_700Bold.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="preload" href="assets/images/hero.webp" as="image" />
+    <link rel="icon" href="assets/images/flama.svg" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <script defer src="src/js/catalog.js"></script>
+    <script defer src="src/js/orders.js"></script>
+    <script defer src="src/js/icons.js"></script>
+    <script defer src="src/js/app.js"></script>
+  </head>
+  <body id="inicio">
+    <header>
+      <div class="wrap bar">
+        <button
+          class="icon mobile"
+          data-action="menu"
+          aria-label="Abrir menú"
+          data-icon="menu"
+        ></button>
+        <a class="brand" href="#inicio"
+          ><img src="assets/images/flama.svg" alt="Store Flama, inicio"
+        /></a>
+        <nav aria-label="Principal">
+          <a href="#inicio" class="active">Inicio</a>
+          <button id="storeBtn" aria-controls="storeMenu" aria-expanded="false">
+            Tienda <span data-icon="down"></span>
+          </button>
+          <a href="#lookbook">Lookbook</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="actions">
+          <button class="icon" data-action="search" data-icon="search" aria-label="Buscar"></button>
+          <button
+            class="icon fav-nav"
+            data-action="favorites"
+            data-icon="heart"
+            aria-label="Favoritos"
+          ></button>
+          <button class="icon" data-action="bag" aria-label="Ver bolsa">
+            <span data-icon="bag"></span><b id="count">0</b>
+          </button>
+        </div>
+      </div>
+      <div id="storeMenu" hidden></div>
+    </header>
+    <main>
+      <section class="hero" aria-roledescription="carrusel" aria-label="Colecciones">
+        <div
+          class="visual"
+          id="visual"
+          role="img"
+          aria-label="Camisa tejida color crudo y jean lavado al sol"
+        ></div>
+        <div class="story" aria-live="polite">
+          <p id="season">Primavera / Verano 2027</p>
+          <h1 id="headline">Nuevo drop</h1>
+          <button class="btn white" id="discover">Ver colección</button>
+        </div>
+        <div class="pagination">
+          <button aria-label="Nuevo drop" aria-current="true"></button>
+          <button aria-label="Denim"></button>
+          <button aria-label="Lookbook"></button>
+        </div>
+        <div class="skip">
+          <button aria-label="Colección anterior" data-icon="prev"></button>
+          <button aria-label="Colección siguiente" data-icon="next"></button>
+        </div>
+      </section>
+      <section class="wrap section" id="tienda">
+        <div class="section-head">
+          <h2 id="catalogTitle">Últimos ingresos</h2>
+          <button class="under" id="all">Ver todo</button>
+        </div>
+        <div class="filters" hidden></div>
+        <div class="cards"></div>
+      </section>
+      <section class="wrap section" id="lookbook">
+        <div class="section-head">
+          <h2>Lookbook</h2>
+          <p>Elegí un look para ver las prendas</p>
+        </div>
+        <div class="looks"></div>
+      </section>
+      <section class="services wrap">
+        <button data-action="delivery">
+          <span data-icon="truck"></span
+          ><span><strong>Envíos a todo el país</strong>Consultar envío</span>
+        </button>
+        <button data-action="pickup">
+          <span data-icon="pin"></span
+          ><span><strong>Retiro en Clorinda</strong>Ver cómo retirar</span>
+        </button>
+        <a class="whatsapp" target="_blank" rel="noopener"
+          ><span data-icon="wa"></span
+          ><span><strong>¿Dudas con tu talle?</strong>Hablá con nosotros</span></a
+        >
+      </section>
+      <section class="wrap section social">
+        <div class="section-head">
+          <h2>Flama en Instagram</h2>
+          <a
+            class="under"
+            href="https://www.instagram.com/store_flama/"
+            target="_blank"
+            rel="noopener"
+            >@store_flama</a
+          >
+        </div>
+        <a
+          class="feed"
+          aria-label="Ver las publicaciones de Store Flama en Instagram"
+          href="https://www.instagram.com/store_flama/"
+          target="_blank"
+          rel="noopener"
+        ></a>
+      </section>
+    </main>
+    <footer id="contacto">
+      <div class="wrap foot">
+        <div>
+          <a href="#inicio" class="brand"><img src="assets/images/flama.svg" alt="Flama" /></a>
+          <p>Clorinda, Formosa · Argentina</p>
+        </div>
+        <div>
+          <h3>Tienda</h3>
+          <button data-category="Todo">Colección</button><a href="#lookbook">Lookbook</a
+          ><button data-action="favorites">Favoritos</button>
+        </div>
+        <div>
+          <h3>Ayuda</h3>
+          <button data-action="how">Cómo comprar</button
+          ><button data-action="delivery">Envíos</button
+          ><button data-action="pickup">Retiro en local</button>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <a class="whatsapp" target="_blank" rel="noopener"><span data-icon="wa"></span>WhatsApp</a
+          ><a href="https://www.instagram.com/store_flama/" target="_blank" rel="noopener"
+            ><span data-icon="ig"></span>Instagram</a
+          >
+        </div>
+      </div>
+      <div class="wrap bottom">
+        © Store Flama
+        <span>Imágenes de referencia. Consultá precios y disponibilidad por WhatsApp.</span>
+      </div>
+    </footer>
+    <dialog aria-labelledby="panel-title"><div id="panel"></div></dialog>
+  </body>
+</html>

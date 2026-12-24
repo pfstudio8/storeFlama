@@ -1,0 +1,15 @@
+{
+  "name": "store-flama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing de indumentaria con catálogo, lookbook y consultas por WhatsApp",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "start": "node scripts/server.mjs",
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  }
+}
